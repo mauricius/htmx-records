@@ -5,5 +5,5 @@ config:
   composer_version: 2-latest
   via: nginx:1.18
   webroot: public
-  database: mysql
+  database: mariadb
   xdebug: false

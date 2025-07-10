@@ -1,0 +1,406 @@
+{
+  "artist": {
+    "name": "The Ocean",
+    "image": "the-ocean.jpg",
+    "biography": "The Ocean, also known as The Ocean Collective, is a German progressive metal band formed in 2000 by guitarist and composer Robin Staps. The band is known for its complex compositions, blending elements of post-metal, sludge metal, and progressive rock. Their music often explores themes related to nature, science, and philosophy, with a particular focus on the ocean and its mysteries. The Ocean has released several critically acclaimed albums and is recognized for their dynamic live performances.",
+    "bandcamp": "https://theocean.bandcamp.com/"
+  },
+  "albums": [
+    {
+        "name": "Precambrian",
+        "year": 2007,
+        "image": "precambrian.jpg",
+        "genre": "Progressive Metal",
+        "songs": [
+            {
+                "name": "Hadean: The Long March of the Yes-Men",
+                "url": "songs/hadean-the-long-march-of-the-yes-men.mp3",
+                "duration": "3:48"
+            },
+            {
+                "name": "Eoarchaean: The Great Void",
+                "url": "songs/eoarchaean-the-great-void.mp3",
+                "duration": "4:46"
+            },
+            {
+                "name": "Palaeoarchaean: Man and the Sea",
+                "url": "songs/palaeoarchaean-man-and-the-sea.mp3",
+                "duration": "2:46"
+            },
+            {
+                "name": "Mesoarchaean: Legions of Winged Octopi",
+                "url": "songs/mesoarchaean-legions-of-winged-octopi.mp3",
+                "duration": "5:20"
+            },
+            {
+                "name": "Neoarchaean: To Burn the Duck of Doubt",
+                "url": "songs/neoarchaean-to-burn-the-duck-of-doubt.mp3",
+                "duration": "5:24"
+            },
+            {
+                "name": "Siderian",
+                "url": "songs/siderian.mp3",
+                "duration": "1:57"
+            },
+            {
+                "name": "Rhyacian: Untimely Meditations",
+                "url": "songs/rhyacian-untimely-meditations.mp3",
+                "duration": "10:57"
+            },
+            {
+                "name": "Orosirian: For the Great Blue Cold Now Reigns",
+                "url": "songs/orosirian-for-the-great-blue-cold-now-reigns.mp3",
+                "duration": "6:29"
+            },
+            {
+                "name": "Statherian",
+                "url": "songs/statherian.mp3",
+                "duration": "5:58"
+            },
+            {
+                "name": "Calymmian: Lake Disappointment",
+                "url": "songs/calymmian-lake-disappointment.mp3",
+                "duration": "8:19"
+            },
+            {
+                "name": "Ectasian: De Profundis",
+                "url": "songs/ectasian-de-profundis.mp3",
+                "duration": "8:58"
+            },
+            {
+                "name": "Stenian: Mount Sorrow",
+                "url": "songs/stenian-mount-sorrow.mp3",
+                "duration": "8:20"
+            },
+            {
+                "name": "Tonian: Confessions of a Dangerous Mind",
+                "url": "songs/tonian-confessions-of-a-dangerous-mind.mp3",
+                "duration": "7:18"
+            },
+            {
+                "name": "Cryogenian",
+                "url": "songs/cryogenian.mp3",
+                "duration": "3:32"
+            }
+        ]
+    },
+    {
+        "name": "Heliocentric",
+        "year": 2009,
+        "image": "heliocentric.jpg",
+        "genre": "Progressive Metal",
+        "songs": [
+            {
+                "name": "Shamayim",
+                "url": "songs/shamayim.mp3",
+                "duration": "1:53"
+            },
+            {
+                "name": "Firmament",
+                "url": "songs/firmament.mp3",
+                "duration": "7:29"
+            },
+            {
+                "name": "The First Commandment of the Luminaries",
+                "url": "songs/the-first-commandment-of-the-luminaries.mp3",
+                "duration": "6:47"
+            },
+            {
+                "name": "Ptolemy Was Wrong",
+                "url": "songs/ptolemy-was-wrong.mp3",
+                "duration": "6:28"
+            },
+            {
+                "name": "Metaphysics of the Hangman",
+                "url": "songs/metaphysics-of-the-hangman.mp3",
+                "duration": "5:41"
+            },
+            {
+                "name": "Catharsis of a Heretic",
+                "url": "songs/catharsis-of-a-heretic.mp3",
+                "duration": "2:08"
+            },
+            {
+                "name": "Swallowed by the Earth",
+                "url": "songs/swallowed-by-the-earth.mp3",
+                "duration": "4:59"
+            },
+            {
+                "name": "Epiphany",
+                "url": "songs/epiphany.mp3",
+                "duration": "3:37"
+            },
+            {
+                "name": "The Origin of Species",
+                "url": "songs/the-origin-of-species.mp3",
+                "duration": "7:23"
+            },
+            {
+                "name": "The Origin of God",
+                "url": "songs/the-origin-of-god.mp3",
+                "duration": "4:33"
+            }
+        ]
+    },
+    {
+        "name": "Anthropocentric",
+        "year": 2010,
+        "image": "anthropocentric.jpg",
+        "genre": "Progressive Metal",
+        "songs": [
+            {
+                "name": "Anthropocentric",
+                "url": "songs/anthropocentric.mp3",
+                "duration": "9:24"
+            },
+            {
+                "name": "The Grand Inquisitor I: Karamazov Baseness",
+                "url": "songs/the-grand-inquisitor-i-karamazov-baseness.mp3",
+                "duration": "5:02"
+            },
+            {
+                "name": "She Was the Universe",
+                "url": "songs/she-was-the-universe.mp3",
+                "duration": "5:39"
+            },
+            {
+                "name": "For He That Wavereth...",
+                "url": "songs/for-he-that-wavereth.mp3",
+                "duration": "2:07"
+            },
+            {
+                "name": "The Grand Inquisitor II: Roots & Locusts",
+                "url": "songs/the-grand-inquisitor-ii-roots-and-locusts.mp3",
+                "duration": "6:33"
+            },
+            {
+                "name": "The Grand Inquisitor III: A Tiny Grain of Faith",
+                "url": "songs/the-grand-inquisitor-iii-a-tiny-grain-of-faith.mp3",
+                "duration": "1:56"
+            },
+            {
+                "name": "Sewers of the Soul",
+                "url": "songs/sewers-of-the-soul.mp3",
+                "duration": "3:44"
+            },
+            {
+                "name": "Wille zum Untergang",
+                "url": "songs/wille-zum-untergang.mp3",
+                "duration": "6:03"
+            },
+            {
+                "name": "Heaven TV",
+                "url": "songs/heaven-tv.mp3",
+                "duration": "5:04"
+            },
+            {
+                "name": "The Almightiness Contradiction",
+                "url": "songs/the-almightiness-contradiction.mp3",
+                "duration": "4:34"
+            }
+        ]
+    },
+    {
+        "name": "Pelagial",
+        "year": 2013,
+        "image": "pelagial.jpg",
+        "genre": "Progressive Metal",
+        "songs": [
+            {
+                "name": "Epipelagic",
+                "url": "songs/epipelagic.mp3",
+                "duration": "1:12"
+            },
+            {
+                "name": "Mesopelagic: Into the Uncanny",
+                "url": "songs/mesopelagic-into-the-uncanny.mp3",
+                "duration": "5:56"
+            },
+            {
+                "name": "Bathyalpelagic I: Impasses",
+                "url": "songs/bathyalpelagic-i-impasses.mp3",
+                "duration": "4:24"
+            },
+            {
+                "name": "Bathyalpelagic II: The Wish in Dreams",
+                "url": "songs/bathyalpelagic-ii-the-wish-in-dreams.mp3",
+                "duration": "3:18"
+            },
+            {
+                "name": "Bathyalpelagic III: Disequilibrated",
+                "url": "songs/bathyalpelagic-iii-disequilibrated.mp3",
+                "duration": "4:27"
+            },
+            {
+                "name": "Abyssopelagic I: Boundless Vasts",
+                "url": "songs/abyssopelagic-i-boundless-vasts.mp3",
+                "duration": "3:27"
+            },
+            {
+                "name": "Abyssopelagic II: Signals of Anxiety",
+                "url": "songs/abyssopelagic-ii-signals-of-anxiety.mp3",
+                "duration": "5:05"
+            },
+            {
+                "name": "Hadopelagic I: Omen of the Deep",
+                "url": "songs/hadopelagic-i-omen-of-the-deep.mp3",
+                "duration": "1:07"
+            },
+            {
+                "name": "Hadopelagic II: Let Them Believe",
+                "url": "songs/hadopelagic-ii-let-them-believe.mp3",
+                "duration": "9:17"
+            },
+            {
+                "name": "Demersal: Cognitive Dissonance",
+                "url": "songs/demersal-cognitive-dissonance.mp3",
+                "duration": "9:05"
+            },
+            {
+                "name": "Benthic: The Origin of Our Wishes",
+                "url": "songs/benthic-the-origin-of-our-wishes.mp3",
+                "duration": "5:55"
+            }
+        ]
+    },
+    {
+        "name": "Phanerozoic I: Palaeozoic",
+        "year": 2018,
+        "image": "phanerozoic-i.png",
+        "genre": "Progressive Metal",
+        "songs": [
+            {
+                "name": "The Cambrian Explosion",
+                "url": "songs/the-cambrian-explosion.mp3",
+                "duration": "1:55"
+            },
+            {
+                "name": "Cambrian II: Eternal Recurrence",
+                "url": "songs/cambrian-ii-eternal-recurrence.mp3",
+                "duration": "7:52"
+            },
+            {
+                "name": "Ordovicium: The Glaciation of Gondwana",
+                "url": "songs/ordovicium-the-glaciation-of-gondwana.mp3",
+                "duration": "4:49"
+            },
+            {
+                "name": "Silurian: Age of Sea Scorpions",
+                "url": "songs/silurian-age-of-sea-scorpions.mp3",
+                "duration": "9:36"
+            },
+            {
+                "name": "Devonian: Nascent",
+                "url": "songs/devonian-nascent.mp3",
+                "duration": "11:05"
+            },
+            {
+                "name": "The Carboniferous: Rainforest Collapse",
+                "url": "songs/the-carboniferous-rainforest-collapse.mp3",
+                "duration": "3:09"
+            },
+            {
+                "name": "Permian: The Great Dying",
+                "url": "songs/permian-the-great-dying.mp3",
+                "duration": "9:22"
+            }
+        ]
+    },
+    {
+        "name": "Phanerozoic II: Mesozoic / Cenozoic",
+        "year": 2020,
+        "image": "phanerozoic-ii.png",
+        "genre": "Progressive Metal",
+        "songs": [
+            {
+                "name": "Triassic",
+                "url": "songs/triassic.mp3",
+                "duration": "8:31"
+            },
+            {
+                "name": "Jurassic / Cretaceous (featuring Jonas Renkse of Katatonia)",
+                "url": "songs/jurassic-cretaceous.mp3",
+                "duration": "13:24"
+            },
+            {
+                "name": "Palaeocene (featuring Tomas Hallbom of Breach and The Old Wind)",
+                "url": "songs/palaeocene.mp3",
+                "duration": "4:00"
+            },
+            {
+                "name": "Eocene",
+                "url": "songs/eocene.mp3",
+                "duration": "3:57"
+            },
+            {
+                "name": "Oligocene",
+                "url": "songs/oligocene.mp3",
+                "duration": "4:00"
+            },
+            {
+                "name": "Miocene / Pliocene",
+                "url": "songs/miocene-pliocene.mp3",
+                "duration": "4:40"
+            },
+            {
+                "name": "Pleistocene",
+                "url": "songs/pleistocene.mp3",
+                "duration": "6:40"
+            },
+            {
+                "name": "Holocene",
+                "url": "songs/holocene.mp3",
+                "duration": "5:47"
+            }
+        ]
+    },
+    {
+        "name": "Holocene",
+        "year": 2023,
+        "image": "holocene.jpg",
+        "genre": "Progressive Metal",
+        "songs": [
+            {
+                "name": "Preboreal",
+                "url": "songs/preboreal.mp3",
+                "duration": "5:04"
+            },
+            {
+                "name": "Boreal",
+                "url": "songs/boreal.mp3",
+                "duration": "3:41"
+            },
+            {
+                "name": "Sea of Reeds",
+                "url": "songs/sea-of-reeds.mp3",
+                "duration": "5:48"
+            },
+            {
+                "name": "Atlantic",
+                "url": "songs/atlantic.mp3",
+                "duration": "8:49"
+            },
+            {
+                "name": "Subboreal",
+                "url": "songs/subboreal.mp3",
+                "duration": "4:46"
+            },
+            {
+                "name": "Unconformities",
+                "url": "songs/unconformities.mp3",
+                "duration": "9:09"
+            },
+            {
+                "name": "Parabiosis",
+                "url": "songs/parabiosis.mp3",
+                "duration": "8:12"
+            },
+            {
+                "name": "Subatlantic",
+                "url": "songs/subatlantic.mp3",
+                "duration": "6:55"
+            }
+        ]
+    }
+  ]
+}

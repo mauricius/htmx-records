@@ -1,0 +1,159 @@
+{
+    "artist": {
+        "name": "Omnerod",
+        "image": "omnerod.jpg",
+        "biography": "Influenced by classic and modern progressive acts as well as inspiring sources from various other genres, Omnerod crafts richly layered and intricate songs that flow from beautiful melodies to roaring aggression. Always thriving to explore fresh musical grounds, is now working on a third full-length effort that should yet again showcase new artistic directions.",
+        "bandcamp": "https://omnerod.bandcamp.com"
+    },
+    "albums": [
+        {
+            "name": "Ivory Dune",
+            "year": 2014,
+            "image": "ivory-dune.jpg",
+            "genre": "Progressive Metal",
+            "songs": [
+                {
+                    "name": "Fingerprint",
+                    "url": "songs/fingerprint.mp3",
+                    "duration": "05:04"
+                },
+                {
+                    "name": "Plastic",
+                    "url": "songs/plastic.mp3",
+                    "duration": "08:42"
+                },
+                {
+                    "name": "Vatnajökull",
+                    "url": "songs/vatnajokull.mp3",
+                    "duration": "03:43"
+                },
+                {
+                    "name": "Dry Feet",
+                    "url": "songs/dry-feet.mp3",
+                    "duration": "08:16"
+                },
+                {
+                    "name": "Etheric Drifting - Datura",
+                    "url": "songs/etheric-drifting-datura.mp3",
+                    "duration": "02:24"
+                },
+                {
+                    "name": "Etheric Drifting - Ascension",
+                    "url": "songs/etheric-drifting-ascension.mp3",
+                    "duration": "09:04"
+                },
+                {
+                    "name": "40 seconds",
+                    "url": "songs/40-seconds.mp3",
+                    "duration": "04:22"
+                },
+                {
+                    "name": "Apeirophobia",
+                    "url": "songs/apeirophobia.mp3",
+                    "duration": "07:43"
+                },
+                {
+                    "name": "Eye Of Koala",
+                    "url": "songs/eye-of-koala.mp3",
+                    "duration": "10:58"
+                },
+                {
+                    "name": "Panspermia",
+                    "url": "songs/panspermia.mp3",
+                    "duration": "15:50"
+                }
+            ]
+        },
+        {
+            "name": "Arteries",
+            "year": 2019,
+            "image": "arteries.jpg",
+            "genre": "Progressive Metal",
+            "songs": [
+                {
+                    "name": "Lines",
+                    "url": "songs/lines.mp3",
+                    "duration": "06:23"
+                },
+                {
+                    "name": "Guide Them",
+                    "url": "songs/guide-them.mp3",
+                    "duration": "09:41"
+                },
+                {
+                    "name": "Newt",
+                    "url": "songs/newt.mp3",
+                    "duration": "03:19"
+                },
+                {
+                    "name": "Ascaris",
+                    "url": "songs/ascaris.mp3",
+                    "duration": "08:41"
+                },
+                {
+                    "name": "Nothing Was Vain",
+                    "url": "songs/nothing-was-vain.mp3",
+                    "duration": "11:19"
+                },
+                {
+                    "name": "Velvet Hooks",
+                    "url": "songs/velvet-hooks.mp3",
+                    "duration": "09:08"
+                },
+                {
+                    "name": "Far From The Tree",
+                    "url": "songs/far-from-the-tree.mp3",
+                    "duration": "07:05"
+                },
+                {
+                    "name": "Sleep",
+                    "url": "songs/sleep.mp3",
+                    "duration": "13:42"
+                }
+            ]
+        },
+        {
+            "name": "The Amensal Rise",
+            "year": 2023,
+            "image": "the-amensal-rise.jpg",
+            "genre": "Progressive Metal",
+            "songs": [
+                {
+                    "name": "Sunday Heat",
+                    "url": "songs/sunday-heat.mp3",
+                    "duration": "05:43"
+                },
+                {
+                    "name": "Satellites",
+                    "url": "songs/satellites.mp3",
+                    "duration": "11:40"
+                },
+                {
+                    "name": "Spore",
+                    "url": "songs/spore.mp3",
+                    "duration": "12:32"
+                },
+                {
+                    "name": "Magnets",
+                    "url": "songs/magnets.mp3",
+                    "duration": "09:48"
+                },
+                {
+                    "name": "The Amensal Rise",
+                    "url": "songs/the-amensal-rise.mp3",
+                    "duration": "11:33"
+                },
+                {
+                    "name": "Towards The Core",
+                    "url": "songs/towards-the-core.mp3",
+                    "duration": "07:50"
+                },
+                {
+                    "name": "The Commensal Fall",
+                    "url": "songs/the-commensal-fall.mp3",
+                    "duration": "10:32"
+                }
+            ]
+        }
+    ]
+}

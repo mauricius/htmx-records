@@ -1,0 +1,84 @@
+{
+  "artist": {
+    "name": "Opeth",
+    "image": "opeth.jpg",
+    "biography": "Opeth is a Swedish progressive metal band formed in 1990 in Stockholm. Renowned for their blend of progressive rock, death metal, and acoustic elements, Opeth's music is characterized by complex compositions, dynamic shifts, and poetic lyrics. Their albums often explore themes of melancholy, nature, and existential reflection."
+  },
+  "albums": [
+    {
+      "name": "Morningrise",
+      "year": 1996,
+      "image": "morningrise.jpg",
+      "genre": "Progressive Death Metal",
+      "songs": [
+        { "name": "Advent", "url": "songs/advent.mp3", "duration": "13:45" },
+        { "name": "The Night and the Silent Water", "url": "songs/the-night-and-the-silent-water.mp3", "duration": "11:00" },
+        { "name": "Nectar", "url": "songs/nectar.mp3", "duration": "10:09" },
+        { "name": "Black Rose Immortal", "url": "songs/black-rose-immortal.mp3", "duration": "20:14" },
+        { "name": "To Bid You Farewell", "url": "songs/to-bid-you-farewell.mp3", "duration": "10:57" }
+      ]
+    },
+    {
+      "name": "My Arms, Your Hearse",
+      "year": 1998,
+      "image": "my-arms-your-hearse.jpg",
+      "genre": "Progressive Death Metal",
+      "songs": [
+        { "name": "Prologue", "url": "songs/prologue.mp3", "duration": "0:59" },
+        { "name": "April Ethereal", "url": "songs/april-ethereal.mp3", "duration": "8:41" },
+        { "name": "When", "url": "songs/when.mp3", "duration": "9:14" },
+        { "name": "Madrigal", "url": "songs/madrigal.mp3", "duration": "1:26" },
+        { "name": "The Amen Corner", "url": "songs/the-amen-corner.mp3", "duration": "8:43" },
+        { "name": "Demon of the Fall", "url": "songs/demon-of-the-fall.mp3", "duration": "6:13" },
+        { "name": "Credence", "url": "songs/credence.mp3", "duration": "5:26" },
+        { "name": "Karma", "url": "songs/karma.mp3", "duration": "7:50" },
+        { "name": "Epilogue", "url": "songs/epilogue.mp3", "duration": "4:02" }
+      ]
+    },
+    {
+      "name": "Deliverance",
+      "year": 2002,
+      "image": "deliverance.jpg",
+      "genre": "Progressive Death Metal",
+      "songs": [
+        { "name": "Wreath", "url": "songs/wreath.mp3", "duration": "11:10" },
+        { "name": "Deliverance", "url": "songs/deliverance.mp3", "duration": "13:36" },
+        { "name": "A Fair Judgement", "url": "songs/a-fair-judgement.mp3", "duration": "10:24" },
+        { "name": "For Absent Friends", "url": "songs/for-absent-friends.mp3", "duration": "2:17" },
+        { "name": "Master's Apprentices", "url": "songs/masters-apprentices.mp3", "duration": "10:33" },
+        { "name": "By the Pain I See in Others", "url": "songs/by-the-pain-i-see-in-others.mp3", "duration": "13:51" }
+      ]
+    },
+    {
+      "name": "Blackwater Park",
+      "year": 2001,
+      "image": "blackwater-park.jpg",
+      "genre": "Progressive Death Metal",
+      "songs": [
+        { "name": "The Leper Affinity", "url": "songs/the-leper-affinity.mp3", "duration": "10:23" },
+        { "name": "Bleak", "url": "songs/bleak.mp3", "duration": "9:16" },
+        { "name": "Harvest", "url": "songs/harvest.mp3", "duration": "6:01" },
+        { "name": "The Drapery Falls", "url": "songs/the-drapery-falls.mp3", "duration": "10:54" },
+        { "name": "Dirge for November", "url": "songs/dirge-for-november.mp3", "duration": "7:54" },
+        { "name": "The Funeral Portrait", "url": "songs/the-funeral-portrait.mp3", "duration": "8:44" },
+        { "name": "Patterns in the Ivy", "url": "songs/patterns-in-the-ivy.mp3", "duration": "1:53" },
+        { "name": "Blackwater Park", "url": "songs/blackwater-park.mp3", "duration": "12:08" }
+      ]
+    },
+    {
+      "name": "Still Life",
+      "year": 1999,
+      "image": "still-life.jpg",
+      "genre": "Progressive Death Metal",
+      "songs": [
+        { "name": "The Moor", "url": "songs/the-moor.mp3", "duration": "11:26" },
+        { "name": "Face of Melinda", "url": "songs/face-of-melinda.mp3", "duration": "7:58" },
+        { "name": "Serenity Painted Death", "url": "songs/serenity-painted-death.mp3", "duration": "9:13" },
+        { "name": "White Cluster", "url": "songs/white-cluster.mp3", "duration": "10:00" },
+        { "name": "Godhead's Lament", "url": "songs/godheads-lament.mp3", "duration": "9:47" },
+        { "name": "Benighted", "url": "songs/benighted.mp3", "duration": "5:00" },
+        { "name": "Moonlapse Vertigo", "url": "songs/moonlapse-vertigo.mp3", "duration": "9:00" }
+      ]
+    }
+  ]
+}

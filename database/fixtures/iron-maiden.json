@@ -1,0 +1,145 @@
+{
+  "artist": {
+    "name": "Iron Maiden",
+    "image": "iron-maiden.jpg",
+    "biography": "Iron Maiden is a British heavy metal band formed in 1975 by bassist Steve Harris. Known for their energetic performances, complex compositions, and iconic mascot Eddie, they have become one of the most successful and influential bands in the history of heavy metal. Their music often features themes of history, mythology, and literature."
+  },
+  "albums": [
+    {
+      "name": "Iron Maiden",
+      "year": 1980,
+      "image": "iron-maiden.jpg",
+      "genre": "Heavy Metal",
+      "songs": [
+        { "name": "Prowler", "url": "songs/prowler.mp3", "duration": "3:56" },
+        { "name": "Sanctuary", "url": "songs/sanctuary.mp3", "duration": "3:16" },
+        { "name": "Remember Tomorrow", "url": "songs/remember-tomorrow.mp3", "duration": "5:29" },
+        { "name": "Running Free", "url": "songs/running-free.mp3", "duration": "3:17" },
+        { "name": "Phantom Of The Opera", "url": "songs/phantom-of-the-opera.mp3", "duration": "7:08" },
+        { "name": "Transylvania", "url": "songs/transylvania.mp3", "duration": "4:19" },
+        { "name": "Strange World", "url": "songs/strange-world.mp3", "duration": "5:32" },
+        { "name": "Charlotte The Harlot", "url": "songs/charlotte-the-harlot.mp3", "duration": "4:13" },
+        { "name": "Iron Maiden", "url": "songs/iron-maiden.mp3", "duration": "3:36" }
+      ]
+    },
+    {
+      "name": "Killers",
+      "year": 1981,
+      "image": "killers.jpg",
+      "genre": "Heavy Metal",
+      "songs": [
+        { "name": "The Ides Of March", "url": "songs/the-ides-of-march.mp3", "duration": "1:46" },
+        { "name": "Wrathchild", "url": "songs/wrathchild.mp3", "duration": "2:55" },
+        { "name": "Murders In The Rue Morgue", "url": "songs/murders-in-the-rue-morgue.mp3", "duration": "4:19" },
+        { "name": "Another Life", "url": "songs/another-life.mp3", "duration": "3:23" },
+        { "name": "Genghis Khan", "url": "songs/genghis-khan.mp3", "duration": "3:02" },
+        { "name": "Innocent Exile", "url": "songs/innocent-exile.mp3", "duration": "3:54" },
+        { "name": "Killers", "url": "songs/killers.mp3", "duration": "5:01" },
+        { "name": "Prodigal Son", "url": "songs/prodigal-son.mp3", "duration": "6:12" },
+        { "name": "Purgatory", "url": "songs/purgatory.mp3", "duration": "3:20" },
+        { "name": "Twilight Zone", "url": "songs/twilight-zone.mp3", "duration": "2:33" },
+        { "name": "Drifter", "url": "songs/drifter.mp3", "duration": "4:49" }
+      ]
+    },
+    {
+      "name": "The Number Of The Beast",
+      "year": 1982,
+      "image": "the-number-of-the-beast.jpg",
+      "genre": "Heavy Metal",
+      "songs": [
+        { "name": "Invaders", "url": "songs/invaders.mp3", "duration": "3:22" },
+        { "name": "Children Of The Damned", "url": "songs/children-of-the-damned.mp3", "duration": "4:33" },
+        { "name": "The Prisoner", "url": "songs/the-prisoner.mp3", "duration": "6:00" },
+        { "name": "22 Acacia Avenue", "url": "songs/22-acacia-avenue.mp3", "duration": "6:38" },
+        { "name": "The Number Of The Beast", "url": "songs/the-number-of-the-beast.mp3", "duration": "4:51" },
+        { "name": "Run To The Hills", "url": "songs/run-to-the-hills.mp3", "duration": "3:50" },
+        { "name": "Gangland", "url": "songs/gangland.mp3", "duration": "3:47" },
+        { "name": "Total Eclipse", "url": "songs/total-eclipse.mp3", "duration": "4:28" },
+        { "name": "Hallowed Be Thy Name", "url": "songs/hallowed-be-thy-name.mp3", "duration": "7:10" }
+      ]
+    },
+    {
+      "name": "Piece Of Mind",
+      "year": 1983,
+      "image": "piece-of-mind.jpg",
+      "genre": "Heavy Metal",
+      "songs": [
+        { "name": "Where Eagles Dare", "url": "songs/where-eagles-dare.mp3", "duration": "6:08" },
+        { "name": "Revelations", "url": "songs/revelations.mp3", "duration": "6:51" },
+        { "name": "Flight Of Icarus", "url": "songs/flight-of-icarus.mp3", "duration": "3:49" },
+        { "name": "Die With Your Boots On", "url": "songs/die-with-your-boots-on.mp3", "duration": "5:22" },
+        { "name": "The Trooper", "url": "songs/the-trooper.mp3", "duration": "4:10" },
+        { "name": "Still Life", "url": "songs/still-life.mp3", "duration": "4:37" },
+        { "name": "Quest For Fire", "url": "songs/quest-for-fire.mp3", "duration": "3:40" },
+        { "name": "Sun And Steel", "url": "songs/sun-and-steel.mp3", "duration": "3:25" },
+        { "name": "To Tame A Land", "url": "songs/to-tame-a-land.mp3", "duration": "7:26" }
+      ]
+    },
+    {
+      "name": "Powerslave",
+      "year": 1984,
+      "image": "powerslave.jpg",
+      "genre": "Heavy Metal",
+      "songs": [
+        { "name": "Aces High", "url": "songs/aces-high.mp3", "duration": "4:31" },
+        { "name": "2 Minutes To Midnight", "url": "songs/2-minutes-to-midnight.mp3", "duration": "6:04" },
+        { "name": "Losfer Words (Big 'Orra)", "url": "songs/losfer-words-big-orra.mp3", "duration": "4:15" },
+        { "name": "Flash Of The Blade", "url": "songs/flash-of-the-blade.mp3", "duration": "4:05" },
+        { "name": "The Duellists", "url": "songs/the-duellists.mp3", "duration": "6:18" },
+        { "name": "Back In The Village", "url": "songs/back-in-the-village.mp3", "duration": "5:02" },
+        { "name": "Powerslave", "url": "songs/powerslave.mp3", "duration": "7:12" },
+        { "name": "Rime Of The Ancient Mariner", "url": "songs/rime-of-the-ancient-mariner.mp3", "duration": "13:45" }
+      ]
+    },
+    {
+      "name": "Somewhere In Time",
+      "year": 1986,
+      "image": "somewhere-in-time.jpg",
+      "genre": "Heavy Metal",
+      "songs": [
+        { "name": "Caught Somewhere In Time", "url": "songs/caught-somewhere-in-time.mp3", "duration": "7:22" },
+        { "name": "Wasted Years", "url": "songs/wasted-years.mp3", "duration": "5:06" },
+        { "name": "Sea Of Madness", "url": "songs/sea-of-madness.mp3", "duration": "5:42" },
+        { "name": "Heaven Can Wait", "url": "songs/heaven-can-wait.mp3", "duration": "7:24" },
+        { "name": "The Loneliness Of The Long Distance Runner", "url": "songs/the-loneliness-of-the-long-distance-runner.mp3", "duration": "6:31" },
+        { "name": "Stranger In A Strange Land", "url": "songs/stranger-in-a-strange-land.mp3", "duration": "5:43" },
+        { "name": "Deja-Vu", "url": "songs/deja-vu.mp3", "duration": "4:55" },
+        { "name": "Alexander The Great", "url": "songs/alexander-the-great.mp3", "duration": "8:35" }
+      ]
+    },
+    {
+      "name": "Seventh Son Of A Seventh Son",
+      "year": 1988,
+      "image": "seventh-son-of-a-seventh-son.jpg",
+      "genre": "Heavy Metal",
+      "songs": [
+        { "name": "Moonchild", "url": "songs/moonchild.mp3", "duration": "5:38" },
+        { "name": "Infinite Dreams", "url": "songs/infinite-dreams.mp3", "duration": "6:08" },
+        { "name": "Can I Play With Madness", "url": "songs/can-i-play-with-madness.mp3", "duration": "3:30" },
+        { "name": "The Evil That Men Do", "url": "songs/the-evil-that-men-do.mp3", "duration": "4:33" },
+        { "name": "Seventh Son Of A Seventh Son", "url": "songs/seventh-son-of-a-seventh-son.mp3", "duration": "9:52" },
+        { "name": "The Prophecy", "url": "songs/the-prophecy.mp3", "duration": "5:04" },
+        { "name": "The Clairvoyant", "url": "songs/the-clairvoyant.mp3", "duration": "4:26" },
+        { "name": "Only The Good Die Young", "url": "songs/only-the-good-die-young.mp3", "duration": "4:40" }
+      ]
+    },
+    {
+      "name": "No Prayer For The Dying",
+      "year": 1990,
+      "image": "no-prayer-for-the-dying.jpg",
+      "genre": "Heavy Metal",
+      "songs": [
+        { "name": "Tailgunner", "url": "songs/tailgunner.mp3", "duration": "4:13" },
+        { "name": "Holy Smoke", "url": "songs/holy-smoke.mp3", "duration": "3:47" },
+        { "name": "No Prayer For The Dying", "url": "songs/no-prayer-for-the-dying.mp3", "duration": "4:22" },
+        { "name": "Public Enema Number One", "url": "songs/public-enema-number-one.mp3", "duration": "4:03" },
+        { "name": "Fates Warning", "url": "songs/fates-warning.mp3", "duration": "4:09" },
+        { "name": "The Assassin", "url": "songs/the-assassin.mp3", "duration": "4:16" },
+        { "name": "Run Silent Run Deep", "url": "songs/run-silent-run-deep.mp3", "duration": "4:34" },
+        { "name": "Hooks In You", "url": "songs/hooks-in-you.mp3", "duration": "4:06" },
+        { "name": "Bring Your Daughter... To The Slaughter", "url": "songs/bring-your-daughter-to-the-slaughter.mp3", "duration": "4:42" },
+        { "name": "Mother Russia", "url": "songs/mother-russia.mp3", "duration": "5:30" }
+      ]
+    }
+  ]
+}

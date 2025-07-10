@@ -1,0 +1,78 @@
+{
+  "artist": {
+    "name": "Deafheaven",
+    "image": "deafheaven.jpg",
+    "biography": "Deafheaven is an American black metal band formed in 2010 in San Francisco, California. Known for their unique blend of black metal, shoegaze, and post-rock, they have garnered critical acclaim for their atmospheric soundscapes and emotionally charged performances. Their music often explores themes of existentialism, nature, and personal struggle.",
+    "bandcamp": "https://deafheaven.bandcamp.com/"
+  },
+  "albums": [
+    {
+      "name": "Lonely People With Power",
+      "year": 2025,
+      "image": "lonely-people-with-power.jpg",
+      "genre": "Black Metal",
+      "songs": [
+        {
+          "name": "Incidental I",
+          "url": "songs/incidental-i.mp3",
+          "duration": "0:56"
+        },
+        {
+          "name": "Doberman",
+          "url": "songs/doberman.mp3",
+          "duration": "6:34"
+        },
+        {
+          "name": "Magnolia",
+          "url": "songs/magnolia.mp3",
+          "duration": "4:14"
+        },
+        {
+          "name": "The Garden Route",
+          "url": "songs/the-garden-route.mp3",
+          "duration": "5:48"
+        },
+        {
+          "name": "Heathen",
+          "url": "songs/heathen.mp3",
+          "duration": "5:02"
+        },
+        {
+          "name": "Amethyst",
+          "url": "songs/amethyst.mp3",
+          "duration": "8:14"
+        },
+        {
+          "name": "Incidental II",
+          "url": "songs/incidental-ii.mp3",
+          "duration": "4:20"
+        },
+        {
+          "name": "Revelator",
+          "url": "songs/revelator.mp3",
+          "duration": "6:24"
+        },
+        {
+          "name": "Body Behavior",
+          "url": "songs/body-behavior.mp3",
+          "duration": "5:23"
+        },
+        {
+          "name": "Incidental III",
+          "url": "songs/incidental-iii.mp3",
+          "duration": "2:08"
+        },
+        {
+          "name": "Winona",
+          "url": "songs/winona.mp3",
+          "duration": "7:28"
+        },
+        {
+          "name": "The Marvelous Orange Tree",
+          "url": "songs/the-marvelous-orange-tree.mp3",
+          "duration": "5:37"
+        }
+      ]
+    }
+  ]
+}

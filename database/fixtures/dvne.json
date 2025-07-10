@@ -1,0 +1,174 @@
+{
+  "artist": {
+    "name": "DVNE",
+    "image": "dvne.jpg",
+    "biography": "DVNE is a Scottish post-metal band formed in 2013. Their music combines elements of post-metal, progressive rock, and sludge, creating expansive soundscapes that explore themes of mythology, science fiction, and the human experience. Known for their intricate compositions and atmospheric live performances, DVNE has established themselves as a prominent act in the underground metal scene.",
+    "bandcamp": "https://songs-of-arrakis.bandcamp.com/"
+  },
+  "albums": [
+    {
+        "name": "Asheran",
+        "year": 2017,
+        "image": "asheran.jpg",
+        "genre": "Post-Metal",
+        "songs": [
+            {
+                "name": "The Crimson Path",
+                "url": "songs/the-crimson-path.mp3",
+                "duration": "8:23"
+            },
+            {
+                "name": "Viridian Bloom",
+                "url": "songs/viridian-bloom.mp3",
+                "duration": "6:50"
+            },
+            {
+                "name": "Thirst",
+                "url": "songs/thirst.mp3",
+                "duration": "8:17"
+            },
+            {
+                "name": "Descent of the Asheran",
+                "url": "songs/descent-of-the-asheran.mp3",
+                "duration": "9:27"
+            },
+            {
+                "name": "Sunsets Grace",
+                "url": "songs/sunsets-grace.mp3",
+                "duration": "4:21"
+            },
+            {
+                "name": "Rite of Seven Mournings",
+                "url": "songs/rite-of-seven-mournings.mp3",
+                "duration": "6:34"
+            },
+            {
+                "name": "Edenfall",
+                "url": "songs/edenfall.mp3",
+                "duration": "7:04"
+            },
+            {
+                "name": "Scion",
+                "url": "songs/scion.mp3",
+                "duration": "9:39"
+            }
+        ]
+    },
+    {
+        "name": "Etemen Ænka",
+        "year": 2021,
+        "image": "etemen-aenka.jpg",
+        "genre": "Post-Metal",
+        "songs": [
+            {
+                "name": "Enûma Eli?",
+                "url": "songs/enuma-eli.mp3",
+                "duration": "4:38"
+            },
+            {
+                "name": "Towers",
+                "url": "songs/towers.mp3",
+                "duration": "9:05"
+            },
+            {
+                "name": "Court of the Matriarch",
+                "url": "songs/court-of-the-matriarch.mp3",
+                "duration": "7:13"
+            },
+            {
+                "name": "Weighing of the Heart",
+                "url": "songs/weighing-of-the-heart.mp3",
+                "duration": "3:05"
+            },
+            {
+                "name": "Omega Severer",
+                "url": "songs/omega-severer.mp3",
+                "duration": "9:42"
+            },
+            {
+                "name": "Adræden",
+                "url": "songs/adraeden.mp3",
+                "duration": "3:13"
+            },
+            {
+                "name": "Sì-XIV",
+                "url": "songs/si-xiv.mp3",
+                "duration": "6:22"
+            },
+            {
+                "name": "Mleccha",
+                "url": "songs/mleccha.mp3",
+                "duration": "8:09"
+            },
+            {
+                "name": "Asphodel",
+                "url": "songs/asphodel.mp3",
+                "duration": "4:41"
+            },
+            {
+                "name": "Satuya",
+                "url": "songs/satuya.mp3",
+                "duration": "11:06"
+            }
+        ]
+    },
+    {
+      "name": "Voidkind",
+      "year": 2024,
+      "image": "voidkind.jpg",
+      "genre": "Post-Metal",
+      "songs": [
+        {
+          "name": "Summa Blasphemia",
+          "url": "songs/summa-blasphemia.mp3",
+          "duration": "5:29"
+        },
+        {
+          "name": "Eleonora",
+          "url": "songs/eleonora.mp3",
+          "duration": "8:49"
+        },
+        {
+          "name": "Reaching for Telos",
+          "url": "songs/reaching-for-telos.mp3",
+          "duration": "5:23"
+        },
+        {
+          "name": "Reliquary",
+          "url": "songs/reliquary.mp3",
+          "duration": "7:47"
+        },
+        {
+          "name": "Path of Dust",
+          "url": "songs/path-of-dust.mp3",
+          "duration": "1:29"
+        },
+        {
+          "name": "Sarmatæ",
+          "url": "songs/sarmatae.mp3",
+          "duration": "4:30"
+        },
+        {
+          "name": "Path of Ether",
+          "url": "songs/path-of-ether.mp3",
+          "duration": "1:30"
+        },
+        {
+          "name": "Abode of the Perfect Soul",
+          "url": "songs/abode-of-the-perfect-soul.mp3",
+          "duration": "7:29"
+        },
+        {
+          "name": "Plērōma",
+          "url": "songs/pleroma.mp3",
+          "duration": "6:01"
+        },
+        {
+          "name": "Cobalt Sun Necropolis",
+          "url": "songs/cobalt-sun-necropolis.mp3",
+          "duration": "9:58"
+        }
+      ]
+    }
+  ]
+}

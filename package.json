@@ -1,0 +1,16 @@
+{
+  "name": "htmx-player",
+  "version": "1.0.0",
+  "description": "A music player built with HTMX and Laravel",
+  "scripts": {
+    "watch": "npx @tailwindcss/cli -i ./resources/assets/input.css -o ./public/assets/css/output.css --watch",
+    "build": "npx @tailwindcss/cli -i ./resources/assets/input.css -o ./public/assets/css/output.css --minify"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.11",
+    "tailwindcss": "^4.1.11"
+  },
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}

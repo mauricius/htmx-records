@@ -1,0 +1,111 @@
+{
+  "artist": {
+    "name": "Psychonaut",
+    "image": "psychonaut.jpg",
+    "biography": "Psychonaut is a psychedelic post-metal collective from Mechelen, Belgium. Their signature sound is heavily influenced by 70’s bands like Led Zeppelin and Pink Floyd, but also draws inspiration from more modern sources like Tool and Amenra.",
+    "bandcamp": "https://psychonautband.bandcamp.com"
+},
+  "albums": [
+    {
+        "name": "Unfold the God Man",
+        "year": 2020,
+        "image": "unfold-the-god-man.jpg",
+        "genre": "Post-Metal",
+        "songs": [
+            {
+                "name": "All I Saw as a Huge Monkey",
+                "url": "songs/all-i-saw-as-a-huge-monkey.mp3",
+                "duration": "6:46"
+            },
+            {
+                "name": "The Story of Your Enslavement",
+                "url": "songs/the-story-of-your-enslavement.mp3",
+                "duration": "4:42"
+            },
+            {
+                "name": "Kabuddah",
+                "url": "songs/kabuddah.mp3",
+                "duration": "5:46"
+            },
+            {
+                "name": "The Fall of Consciousness",
+                "url": "songs/the-fall-of-consciousness.mp3",
+                "duration": "8:52"
+            },
+            {
+                "name": "Sananda",
+                "url": "songs/sananda.mp3",
+                "duration": "9:49"
+            },
+            {
+                "name": "Celestial Dictator",
+                "url": "songs/celestial-dictator.mp3",
+                "duration": "6:33"
+            },
+            {
+                "name": "Halls of Amenti",
+                "url": "songs/halls-of-amenti.mp3",
+                "duration": "6:15"
+            },
+            {
+                "name": "Nexus",
+                "url": "songs/nexus.mp3",
+                "duration": "4:55"
+            },
+            {
+                "name": "Nothing is Consciousless",
+                "url": "songs/nothing-is-consciousless.mp3",
+                "duration": "15:39"
+            }
+        ]
+    },
+    {
+        "name": "Violate Consensus Reality",
+        "year": 2022,
+        "image": "violate-consensus-reality.jpg",
+        "genre": "Post-Metal",
+        "songs": [
+            {
+                "name": "A Storm Approaching",
+                "url": "songs/a-storm-approaching.mp3",
+                "duration": "5:48"
+            },
+            {
+                "name": "All Your Gods Have Gone",
+                "url": "songs/all-your-gods-have-gone.mp3",
+                "duration": "4:14"
+            },
+            {
+                "name": "Age of Separation",
+                "url": "songs/age-of-separation.mp3",
+                "duration": "5:40"
+            },
+            {
+                "name": "Violate Consensus Reality",
+                "url": "songs/violate-consensus-reality.mp3",
+                "duration": "8:51"
+            },
+            {
+                "name": "Hope",
+                "url": "songs/hope.mp3",
+                "duration": "5:03"
+            },
+            {
+                "name": "Interbeing",
+                "url": "songs/interbeing.mp3",
+                "duration": "6:51"
+            },
+            {
+                "name": "A Pacifist's Guide to Violence",
+                "url": "songs/a-pacifists-guide-to-violence.mp3",
+                "duration": "3:29"
+            },
+            {
+                "name": "Towards the Edge",
+                "url": "songs/towards-the-edge.mp3",
+                "duration": "12:53"
+            }
+        ]
+    }
+  ]
+}

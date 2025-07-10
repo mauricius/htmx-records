@@ -1,0 +1,180 @@
+{
+  "artist": {
+    "name": "Between the Buried and Me",
+    "image": "btbam.jpg",
+    "biography": "Between the Buried and Me is an American progressive metal band formed in 2000 in Raleigh, North Carolina. Known for their technical musicianship and genre-blending compositions, BTBAM's music incorporates elements of metalcore, progressive rock, jazz, and more. Their albums often feature conceptual storytelling and intricate song structures.",
+    "bandcamp": "https://btbam.bandcamp.com"
+  },
+  "albums": [
+    {
+      "name": "The Silent Circus",
+      "year": 2003,
+      "image": "the-silent-circus.jpg",
+      "genre": "Progressive Metalcore",
+      "songs": [
+        { "name": "Lost Perfection A) Coulrophobia", "url": "songs/lost-perfection.mp3", "duration": "4:13" },
+        { "name": "B) Anablephobia", "url": "songs/anablephobia.mp3", "duration": "3:01" },
+        { "name": "Camilla Rhodes", "url": "songs/camilla-rhodes.mp3", "duration": "4:49" },
+        { "name": "Mordecai", "url": "songs/mordecai.mp3", "duration": "5:48" },
+        { "name": "Reaction", "url": "songs/reaction.mp3", "duration": "2:01" },
+        { "name": "Shevanel Take 2", "url": "songs/shevanel-take-2.mp3", "duration": "3:14" },
+        { "name": "Ad a dglgmut", "url": "songs/ad-a-dglgmut.mp3", "duration": "7.38" },
+        { "name": "Destructo Spin", "url": "songs/destructo-spin.mp3", "duration": "4:46" },
+        { "name": "Aesthetic", "url": "songs/aesthetic.mp3", "duration": "3:45" },
+        { "name": "The Need for Repetition", "url": "songs/the-need-for-repetition.mp3", "duration": "13:37" }
+      ]
+    },
+    {
+        "name": "Alaska",
+        "year": 2005,
+        "image": "alaska.jpg",
+        "genre": "Progressive Metalcore",
+        "songs": [
+          { "name": "All Bodies", "url": "songs/all-bodies.mp3", "duration": "6:12" },
+          { "name": "Alaska", "url": "songs/alaska.mp3", "duration": "3:57" },
+          { "name": "Croakies and Boatshoes", "url": "songs/croakies-and-boatshoes.mp3", "duration": "2:22" },
+          { "name": "Selkies: The Endless Obsession", "url": "songs/selkies.mp3", "duration": "7:23" },
+          { "name": "Breathe in, Breathe Out", "url": "songs/breathe-in-breathe-out.mp3", "duration": "0:55" },
+          { "name": "Roboturner", "url": "songs/roboturner.mp3", "duration": "7:07" },
+          { "name": "Backwards Marathon", "url": "songs/backwards-marathon.mp3", "duration": "8:27" },
+          { "name": "Medicine Wheel", "url": "songs/medicine-wheel.mp3", "duration": "4:18" },
+          { "name": "The Primer", "url": "songs/the-primer.mp3", "duration": "4:46" },
+          { "name": "Autodidact", "url": "songs/autodidact.mp3", "duration": "5:30" },
+          {"name": "Laser Speed", "url": "songs/laser-speed.mp3", "duration": "2:53"}
+        ]
+    },
+    {
+      "name": "Colors",
+      "year": 2007,
+      "image": "colors.jpg",
+      "genre": "Progressive Metal",
+      "songs": [
+        { "name": "Foam Born (A) The Backtrack", "url": "songs/foam-born-backtrack.mp3", "duration": "2:13" },
+        { "name": "Foam Born (B) The Decade of Statues", "url": "songs/foam-born-decade-of-statues.mp3", "duration": "5:20" },
+        { "name": "Informal Gluttony", "url": "songs/informal-gluttony.mp3", "duration": "6:47" },
+        { "name": "Sun of Nothing", "url": "songs/sun-of-nothing.mp3", "duration": "10:59" },
+        { "name": "Ants of the Sky", "url": "songs/ants-of-the-sky.mp3", "duration": "13:10" },
+        { "name": "Prequel to the Sequel", "url": "songs/prequel-to-the-sequel.mp3", "duration": "8:36" },
+        { "name": "Viridian", "url": "songs/viridian.mp3", "duration": "2:51" },
+        { "name": "White Walls", "url": "songs/white-walls.mp3", "duration": "14:13" }
+      ]
+    },
+    {
+      "name": "The Great Misdirect",
+      "year": 2009,
+      "image": "the-great-misdirect.jpg",
+      "genre": "Progressive Metal",
+      "songs": [
+        { "name": "Mirrors", "url": "songs/mirrors.mp3", "duration": "3:38" },
+        { "name": "Obfuscation", "url": "songs/obfuscation.mp3", "duration": "9:15" },
+        { "name": "Disease, Injury, Madness", "url": "songs/disease-injury-madness.mp3", "duration": "11:03" },
+        { "name": "Fossil Genera (A Feed from Cloud Mountain)", "url": "songs/fossil-genera.mp3", "duration": "8:17" },
+        { "name": "Desert of Song", "url": "songs/desert-of-song.mp3", "duration": "5:33" },
+        { "name": "Swim to the Moon", "url": "songs/swim-to-the-moon.mp3", "duration": "17:53" }
+      ]
+    },
+    {
+      "name": "Parallax II: Future Sequence",
+      "year": 2012,
+      "image": "parallax-ii.jpg",
+      "genre": "Progressive Metal",
+      "songs": [
+        { "name": "Goodbye to Everything", "url": "songs/goodbye-to-everything.mp3", "duration": "1:39" },
+        { "name": "Astral Body", "url": "songs/astral-body.mp3", "duration": "5:01" },
+        { "name": "Lay Your Ghosts to Rest", "url": "songs/lay-your-ghosts-to-rest.mp3", "duration": "10:19" },
+        { "name": "Autumn", "url": "songs/autumn.mp3", "duration": "1:46" },
+        { "name": "Extremophile Elite", "url": "songs/extremophile-elite.mp3", "duration": "7:51" },
+        { "name": "Parallax", "url": "songs/parallax.mp3", "duration": "1:43" },
+        { "name": "The Black Box", "url": "songs/the-black-box.mp3", "duration": "2:10" },
+        { "name": "Telos", "url": "songs/telos.mp3", "duration": "9:44" },
+        { "name": "Bloom", "url": "songs/bloom.mp3", "duration": "3:29" },
+        { "name": "Melting City", "url": "songs/melting-city.mp3", "duration": "11:23" },
+        { "name": "Silent Flight Parliament", "url": "songs/silent-flight-parliament.mp3", "duration": "10:45" },
+        { "name": "Goodbye to Everything Reprise", "url": "songs/goodbye-to-everything-reprise.mp3", "duration": "2:29" }
+      ]
+    },
+    {
+      "name": "Coma Ecliptic",
+      "year": 2015,
+      "image": "coma-ecliptic.jpg",
+      "genre": "Progressive Metal",
+      "songs": [
+        { "name": "Node", "url": "songs/node.mp3", "duration": "2:03" },
+        { "name": "The Coma Machine", "url": "songs/the-coma-machine.mp3", "duration": "7:35" },
+        { "name": "Dim Ignition", "url": "songs/dim-ignition.mp3", "duration": "2:15" },
+        { "name": "Famine Wolf", "url": "songs/famine-wolf.mp3", "duration": "6:49" },
+        { "name": "King Redeem / Queen Serene", "url": "songs/king-redeem-queen-serene.mp3", "duration": "7:03" },
+        { "name": "Turn on the Darkness", "url": "songs/turn-on-the-darkness.mp3", "duration": "8:27" },
+        { "name": "The Ectopic Stroll", "url": "songs/the-ectopic-stroll.mp3", "duration": "6:04" },
+        { "name": "Rapid Calm", "url": "songs/rapid-calm.mp3", "duration": "7:45" },
+        { "name": "Memory Palace", "url": "songs/memory-palace.mp3", "duration": "9:57" },
+        { "name": "Option Oblivion", "url": "songs/option-oblivion.mp3", "duration": "4:22" },
+        { "name": "Life in Velvet", "url": "songs/life-in-velvet.mp3", "duration": "4:39" }
+      ]
+    },
+    {
+        "name": "Automata I",
+        "year": 2018,
+        "image": "automata-i.jpg",
+        "genre": "Progressive Metal",
+        "songs": [
+          { "name": "Condemned to the Gallows", "url": "songs/condemned-to-the-gallows.mp3", "duration": "6:35" },
+          { "name": "House Organ", "url": "songs/house-organ.mp3", "duration": "3:41" },
+          { "name": "Yellow Eyes", "url": "songs/yellow-eyes.mp3", "duration": "8:45" },
+          { "name": "Millions", "url": "songs/millions.mp3", "duration": "4:44" },
+          { "name": "Gold Distance", "url": "songs/gold-distance.mp3", "duration": "1:02" },
+          { "name": "Blot", "url": "songs/blot.mp3", "duration": "10:27" }
+        ]
+    },
+    {
+        "name": "Automata II",
+        "year": 2018,
+        "image": "automata-ii.jpg",
+        "genre": "Progressive Metal",
+        "songs": [
+          { "name": "The Proverbial Bellow", "url": "songs/the-proverbial-bellow.mp3", "duration": "13:16" },
+          { "name": "Glide", "url": "songs/glide.mp3", "duration": "2:13" },
+          { "name": "Voice of Trespass", "url": "songs/voice-of-trespass.mp3", "duration": "7:58" },
+          { "name": "The Grid", "url": "songs/the-grid.mp3", "duration": "9:35" }
+        ]
+    },
+    {
+      "name": "Colors II",
+      "year": 2021,
+      "image": "colors-ii.png",
+      "genre": "Progressive Metal",
+      "songs": [
+        { "name": "Monochrome", "url": "songs/monochrome.mp3", "duration": "2:11" },
+        { "name": "The Double Helix of Extinction", "url": "songs/double-helix-of-extinction.mp3", "duration": "5:19" },
+        { "name": "Revolution in Limbo", "url": "songs/revolution-in-limbo.mp3", "duration": "8:10" },
+        { "name": "Fix the Error", "url": "songs/fix-the-error.mp3", "duration": "5:01" },
+        { "name": "Never Seen / Future Shock", "url": "songs/never-seen-future-shock.mp3", "duration": "7:52" },
+        { "name": "Stare into the Abyss", "url": "songs/stare-into-the-abyss.mp3", "duration": "3:54" },
+        { "name": "Prehistory", "url": "songs/prehistory.mp3", "duration": "6:31" },
+        { "name": "Bad Habits", "url": "songs/bad-habits.mp3", "duration": "8:37" },
+        { "name": "The Future Is Behind Us", "url": "songs/the-future-is-behind-us.mp3", "duration": "6:10" },
+        { "name": "Turbulent", "url": "songs/turbulent.mp3", "duration": "7:33" },
+        { "name": "Sfumato", "url": "songs/sfumato.mp3", "duration": "2:13" },
+        { "name": "Human Is Hell (Another One with Love)", "url": "songs/human-is-hell.mp3", "duration": "15:08" }
+      ]
+    },
+    {
+        "name": "The Blue Nowhere",
+        "year": 2025,
+        "image": "the-blue-nowhere.jpg",
+        "genre": "Progressive Metal",
+        "songs": [
+            { "name": "Things We Tell Ourselves in the Dark", "url": "songs/things-we-tell-ourselves-in-the-dark.mp3", "duration": "7:59" },
+            { "name": "God Terror", "url": "songs/god-terror.mp3", "duration": "6:41" },
+            { "name": "Absent Thereafter", "url": "songs/absent-thereafter.mp3", "duration": "10:28" },
+            { "name": "Pause", "url": "songs/pause.mp3", "duration": "2:49" },
+            { "name": "Door #3", "url": "songs/door-3.mp3", "duration": "5:58" },
+            { "name": "Mirador Uncoil", "url": "songs/mirador-uncoil.mp3", "duration": "0:52" },
+            { "name": "Psychomanteum", "url": "songs/psychomanteum.mp3", "duration": "11:12" },
+            { "name": "Slow Paranoia", "url": "songs/slow-paranoia.mp3", "duration": "11:28" },
+            { "name": "The Blue Nowhere", "url": "songs/the-blue-nowhere.mp3", "duration": "6:01" },
+            { "name": "Beautifully Human", "url": "songs/beautifully-human.mp3", "duration": "7:52" }
+        ]
+    }
+  ]
+}
