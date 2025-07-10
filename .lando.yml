@@ -1,0 +1,9 @@
+name: htmx-player
+recipe: laravel
+config:
+  php: '8.4'
+  composer_version: 2-latest
+  via: nginx:1.18
+  webroot: public
+  database: mysql
+  xdebug: false
