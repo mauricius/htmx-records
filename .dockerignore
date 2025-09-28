@@ -1,0 +1,13 @@
+**/node_modules/
+.git
+.github
+data
+public/assets/css
+public/images
+public/songs
+tests
+npm-debug.log
+.coverage
+.coverage.*
+.env
+.aws
