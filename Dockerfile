@@ -1,5 +1,9 @@
 FROM serversideup/php:8.4-unit AS base
 
+LABEL org.opencontainers.image.source=https://github.com/mauricius/htmx-records
+LABEL org.opencontainers.image.description="HTMX Records"
+LABEL org.opencontainers.image.licenses=MIT
+
 # https://serversideup.net/open-source/docker-php/docs/laravel/laravel-automations
 ENV AUTORUN_ENABLED=true
 ENV PHP_OPCACHE_ENABLE=1
