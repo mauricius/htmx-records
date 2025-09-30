@@ -51,8 +51,8 @@
             Already registered?
         </a>
 
-        <x-primary-button class="ms-4 cursor-pointer">
+        <x-buttons.primary-button class="ms-4 cursor-pointer">
             Register
-        </x-primary-button>
+        </x-buttons.primary-button>
     </div>
  </form>

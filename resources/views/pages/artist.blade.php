@@ -6,8 +6,7 @@
             <div class="shadow-xl mr-16 w-72 md:w-auto">
                 <img src="{{ asset('images/artists/' . $artist->image) }}" aria-hidden="true" width="400" height="400"
                     class="block rounded-md relative z-10 bg-white"
-                    style="view-transition-name: artist-{{ $artist->id }};"
-                />
+                    style="view-transition-name: artist-{{ $artist->id }};" />
             </div>
 
             <div class="w-1/2">

@@ -1,5 +1,6 @@
 FROM serversideup/php:8.4-unit AS base
 
+# https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry#labelling-container-images
 LABEL org.opencontainers.image.source=https://github.com/mauricius/htmx-records
 LABEL org.opencontainers.image.description="HTMX Records"
 LABEL org.opencontainers.image.licenses=MIT
@@ -8,12 +9,6 @@ LABEL org.opencontainers.image.licenses=MIT
 ENV AUTORUN_ENABLED=true
 ENV PHP_OPCACHE_ENABLE=1
 ENV SSL_MODE=off
-
-# Switch to root so we can do root things
-#USER root
-
-# Install the exif extension with root permissions
-#RUN install-php-extensions exif
 
 USER www-data
 

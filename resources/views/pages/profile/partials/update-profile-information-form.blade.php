@@ -16,7 +16,7 @@
                 <x-forms.text-input id="name" name="name" type="text"
                     class="mt-1 block w-full {{ $errors->has('name') ? 'outline-red-500' : 'outline-white/10' }}"
                     :value="$input['name'] ?? $user->name" required autofocus autocomplete="name" />
-                @if($errors->has('name'))
+                @if ($errors->has('name'))
                     <x-forms.input-error :messages="$errors->get('name')" class="mt-2" />
                 @endif
             </div>
@@ -26,22 +26,17 @@
                 <x-forms.text-input id="email" name="email" type="email"
                     class="mt-1 block w-full {{ $errors->has('email') ? 'outline-red-500' : 'outline-white/10' }}"
                     :value="$input['email'] ?? $user->email" required autocomplete="username" />
-                @if($errors->has('email'))
+                @if ($errors->has('email'))
                     <x-forms.input-error :messages="$errors->get('email')" class="mt-2" />
                 @endif
             </div>
 
             <div class="flex items-center gap-4">
-                <x-primary-button>Save</x-primary-button>
+                <x-buttons.primary-button>Save</x-buttons.primary-button>
 
                 @if (isset($status) && $status === 'profile-updated')
-                    <p
-                        x-data="{ show: true }"
-                        x-show="show"
-                        x-transition
-                        x-init="setTimeout(() => show = false, 2000)"
-                        class="text-sm text-gray-600 dark:text-gray-400"
-                    >Saved</p>
+                    <p x-data="{ show: true }" x-show="show" x-transition x-init="setTimeout(() => show = false, 2000)"
+                        class="text-sm text-gray-600 dark:text-gray-400">Saved</p>
                 @endif
             </div>
         </form>

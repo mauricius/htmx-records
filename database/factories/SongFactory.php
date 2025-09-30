@@ -24,7 +24,7 @@ final class SongFactory extends Factory
             'url' => $this->faker->url(),
             'duration' => $this->faker->numerify('#:##'),
             'album_id' => Album::factory(),
-            'artist_id' => fn(array $attributes) => Album::find($attributes['album_id'])->artist_id,
+            'artist_id' => fn (array $attributes) => Album::find($attributes['album_id'])->artist_id,
         ];
     }
 }

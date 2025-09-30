@@ -17,9 +17,9 @@
         </div>
 
         <div class="flex items-center justify-end mt-4">
-            <x-primary-button class="cursor-pointer">
+            <x-buttons.primary-button class="cursor-pointer">
                 {{ __('Email Password Reset Link') }}
-            </x-primary-button>
+            </x-buttons.primary-button>
         </div>
     </form>
 </x-guest-layout>

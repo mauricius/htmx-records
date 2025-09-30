@@ -26,9 +26,9 @@ final class UserAvatarController
         }
 
         if ($user->avatar) {
-            $filename = basename($user->avatar);
+            $filename = basename((string) $user->avatar);
 
-            Storage::disk('public')->delete('avatars/' . $filename);
+            Storage::disk('public')->delete('avatars/'.$filename);
         }
 
         $path = Storage::url($path);

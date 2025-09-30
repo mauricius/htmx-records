@@ -3,7 +3,7 @@
 <x-app-layout>
     <section class="py-8">
         <div class="container mx-auto max-w-screen-lg px-6 lg:px-0 flex items-center flex-wrap pt-4 pb-12">
-             <x-title>
+            <x-title>
                 Albums
             </x-title>
 
@@ -20,7 +20,7 @@
             </div>
 
             <div hx-boost="true">
-                {{  $albums->links() }}
+                {{ $albums->links() }}
             </div>
         </div>
     </section>

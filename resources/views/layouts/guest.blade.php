@@ -4,11 +4,10 @@
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
 
-        <title>{{ config('app.name', 'Laravel') }}</title>
+       <title>@yield('title') | {{ config('app.name', 'Laravel') }}</title>
 
         <link rel="stylesheet" href="{{ asset('assets/css/output.css') }}" />
-        <script src="https://unpkg.com/htmx.org@2.0.4"
-            integrity="sha384-HGfztofotfshcF7+8n44JQL2oJmowVChPTg48S+jvZoztPfvwD79OC/LTtG6dMp+" crossorigin="anonymous"></script>
+        <script src="https://unpkg.com/htmx.org@2.0.6/dist/htmx.min.js" crossorigin="anonymous" integrity="sha256-JZiqjRnDi7DxuuhbLvLipPqJJYAxMWMe12IFK+wkjoc="></script>
 
         @include('partials.favicons')
     </head>

@@ -10,7 +10,7 @@
     "@tailwindcss/cli": "^4.1.11",
     "tailwindcss": "^4.1.11"
   },
-  "author": "",
-  "license": "ISC",
+  "author": "Maurizio Bonani",
+  "license": "MIT",
   "type": "module"
 }
