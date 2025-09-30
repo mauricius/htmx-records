@@ -1,10 +1,14 @@
+@php
+    use App\View\AssetUrls;
+@endphp
+
 @section('title', $artist->name)
 
 <x-app-layout>
     <section>
         <div class="mx-auto max-w-screen-lg px-6 lg:px-0 flex flex-col items-start md:flex-row pt-8 pb-12">
             <div class="shadow-xl mr-16 w-72 md:w-auto">
-                <img src="{{ asset('images/artists/' . $artist->image) }}" aria-hidden="true" width="400" height="400"
+                <img src="{{ asset('static/images/artists/' . $artist->image) }}" aria-hidden="true" width="400" height="400"
                     class="block rounded-md relative z-10 bg-white"
                     style="view-transition-name: artist-{{ $artist->id }};" />
             </div>
@@ -16,7 +20,7 @@
                 <p class="mt-12 dark:text-gray-300">{{ $artist->biography }}</p>
 
                 @if ($artist->bandcamp)
-                    <x-bandcamp-button :href="$artist->bandcamp" target="_blank" rel="noopener" class="mt-6 w-full" />
+                    <x-buttons.bandcamp-button :href="$artist->bandcamp" target="_blank" rel="noopener" class="mt-6 w-full" />
                 @endif
             </div>
         </div>
@@ -29,7 +33,7 @@
                 @foreach ($albums as $album)
                     @include('components.album-card', [
                         'id' => $album->id,
-                        'image_url' => asset('images/albums/' . $album->image),
+                        'image_url' => AssetUrls::albumImage($album->image),
                         'url' => route('albums.show', $album->id),
                         'artist' => $artist->name,
                         'name' => $album->name,

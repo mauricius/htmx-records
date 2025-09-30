@@ -3,8 +3,7 @@
 .github
 data
 public/assets/css
-public/images
-public/songs
+public/static
 tests
 npm-debug.log
 .coverage

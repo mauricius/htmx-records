@@ -54,8 +54,8 @@ final class DatabaseSeeder extends Seeder
                 DB::table('songs')->insert([
                     'name' => $song['name'],
                     'url' => $anonymize
-                        ? 'songs/song'.random_int(1, 4).'.mp3'
-                        : sprintf('songs/albums/%s - %s/%s %s.mp3', $content['artist']['name'], $album['name'], $track, $song['name']),
+                        ? 'static/songs/song'.random_int(1, 4).'.mp3'
+                        : sprintf('static/songs/albums/%s - %s/%s %s.mp3', $content['artist']['name'], $album['name'], $track, $song['name']),
                     'duration' => $song['duration'],
                     'number' => $i + 1,
                     'artist_id' => $artistId,

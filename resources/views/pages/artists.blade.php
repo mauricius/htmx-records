@@ -1,3 +1,7 @@
+@php
+    use App\View\AssetUrls;
+@endphp
+
 @section('title', 'Artists')
 
 <x-app-layout>
@@ -11,7 +15,7 @@
                 @foreach ($artists as $artist)
                     @include('components.artist-card', [
                         'id' => $artist->id,
-                        'image_url' => asset('images/artists/' . $artist->image),
+                        'image_url' => AssetUrls::artistImage($artist->image),
                         'url' => route('artists.show', $artist->id),
                         'artist' => $artist->name,
                         'name' => $artist->name,

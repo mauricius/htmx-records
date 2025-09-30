@@ -47,11 +47,6 @@ final class Album extends Model
         'id',
     ];
 
-    public function imageUrl(): string
-    {
-        return asset('images/albums/'.$this->image);
-    }
-
     public function isPlaying(): bool
     {
         return Session::get('album') === $this->id;

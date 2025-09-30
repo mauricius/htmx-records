@@ -2,6 +2,7 @@
 
 @php
     use App\Events\PlayerEvent;
+    use App\View\AssetUrls;
 @endphp
 
 <x-app-layout>
@@ -9,7 +10,7 @@
         <div
             class="container mx-auto max-w-screen-lg px-6 lg:px-0 flex flex-col items-start md:items-end md:flex-row pt-8 pb-12">
             <div class="relative shadow-xl mr-32 w-72 md:w-auto">
-                <img src="{{ $album->imageUrl() }}" aria-hidden="true" width="400" height="400"
+                <img src="{{ AssetUrls::albumImage($album->image) }}" aria-hidden="true" width="400" height="400"
                     class="block rounded-md tag-album-cover relative z-10 bg-white"
                     style="view-transition-name: record-{{ $album->id }};" />
                 <img src="{{ asset('images/vynil-lp.webp') }}" alt="Vinyl" width="400" height="400"
