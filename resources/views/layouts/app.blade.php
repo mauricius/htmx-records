@@ -23,7 +23,7 @@
         }
     </style>
 
-    <link rel="stylesheet" href="{{ asset('assets/css/output.css') }}" />
+    <link rel="stylesheet" href="{{ asset('assets/css/output.css?v=' . config('assets.css_hash')) }}" />
     <script src="https://unpkg.com/htmx.org@2.0.6/dist/htmx.min.js" crossorigin="anonymous" integrity="sha256-tnaO7U86+Ftzp1BUcBvWDhfKxxiu8rf2slTl4OIEVhY="></script>
     <script src="https://cdn.jsdelivr.net/npm/htmx-ext-head-support@2.0.2" crossorigin="anonymous"></script>
     <script src="https://unpkg.com/alpinejs@3.15.0/dist/cdn.min.js" defer crossorigin="anonymous" integrity="sha256-4EHxtjnR5rL8JzbY12OKQJr81ESm7JBEb49ORPo29AY="></script>

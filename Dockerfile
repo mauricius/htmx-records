@@ -40,6 +40,9 @@ COPY ./resources/ /var/www/html/resources
 
 RUN npm ci && npm run build
 
+# Generate a hash of the CSS file for cache busting
+ENV CSS_HASH=$(sha1sum /var/www/html/public/assets/css/output.css | awk '{print $1}')
+
 FROM base
 
 COPY --chown=www-data:www-data . /var/www/html
