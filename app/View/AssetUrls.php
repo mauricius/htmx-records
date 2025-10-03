@@ -8,11 +8,11 @@ final class AssetUrls
 {
     public static function artistImage(string $image): string
     {
-        return asset('static/images/artists/' . $image);
+        return asset('static/images/artists/'.$image);
     }
 
     public static function albumImage(string $image): string
     {
-        return asset('static/images/albums/' . $image);
+        return asset('static/images/albums/'.$image);
     }
 }

@@ -1,4 +1,5 @@
 @php
+    use App\View\AssetUrls;
     /** @var Collection $songs */
 @endphp
 
@@ -45,7 +46,7 @@ hx-include="[name='playlist-open']"
     <div
         class="bg-white border-gray-100 dark:bg-gray-900 dark:border-pink-500 border-t p-2 sm:p-10 lg:p-4 xl:px-10 xl:pt-8">
         <div class="flex items-center space-x-4">
-            <img src="{{ $current->album->imageUrl() }}"
+            <img src="{{ AssetUrls::albumImage($current->album->image) }}"
                 alt="{{ $current->artist->name }} - {{ $current->album->name }} album cover" width="88" height="88"
                 class="flex-none rounded-lg" loading="lazy" />
             <div class="min-w-0 space-y-1 font-semibold" hx-boost="true">
@@ -167,7 +168,7 @@ hx-include="[name='playlist-open']"
                 @endif
             >
                 <img
-                    src="{{ $song->album->imageUrl() }}"
+                    src="{{ AssetUrls::albumImage($song->album->image) }}"
                     alt="{{ $song->artist->name }} - {{ $song->album->name }} album cover"
                     class="w-12 h-12 rounded bg-slate-100 flex-none" loading="lazy"
                 />

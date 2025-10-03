@@ -20,7 +20,7 @@ final class ArtistFactory extends Factory
     {
         return [
             'name' => $this->faker->sentence(3),
-            'image' => null,
+            'image' => 'some-image.jpg',
         ];
     }
 }

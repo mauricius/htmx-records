@@ -16,7 +16,7 @@ final class AlbumFactory extends Factory
     {
         return [
             'name' => $this->faker->sentence(3),
-            'image' => null,
+            'image' => 'some-image.jpg',
             'genre' => $this->faker->word(),
             'year' => (string) $this->faker->year(),
             'artist_id' => Artist::factory(),
