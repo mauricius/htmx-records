@@ -47,7 +47,7 @@
 
         <hr class="my-4">
 
-        <x-primary-button
+        <x-buttons.primary-button
             type="button"
             hx-delete="{{ route('notifications.clear') }}"
             hx-confirm="Are you sure you want to clear all notifications?"
@@ -55,7 +55,7 @@
             hx-swap="outerHTML"
         >
             Clear All
-        </x-primary-button>
+        </x-buttons.primary-button>
     @else
         Nothing to see here!
     @endif
