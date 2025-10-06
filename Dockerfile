@@ -40,15 +40,18 @@ COPY ./resources/ /var/www/html/resources
 
 RUN npm ci && npm run build
 
-# Generate a hash of the CSS file for cache busting
-RUN CSS_HASH=$(sha1sum /var/www/html/public/assets/css/output.css | awk '{print $1}') && \
-    echo "CSS_HASH=$CSS_HASH" >> /etc/environment
+RUN rm -rf ./node_modules
+
+RUN CSS_HASH=$(sha1sum ./public/assets/css/output.css | cut -c1-10) && \
+    mv ./public/assets/css/output.css ./public/assets/css/output-$CSS_HASH.css && \
+    echo "{\"/assets/css/output.css\": \"/assets/css/output-$CSS_HASH.css\"}" > ./public/mix-manifest.json
 
 FROM base
 
 COPY --chown=www-data:www-data . /var/www/html
 
 COPY --from=dependencies --chown=www-data:www-data /var/www/html/vendor /var/www/html/vendor
+COPY --from=dependencies --chown=www-data:www-data /var/www/html/public/mix-manifest.json /var/www/html/public/mix-manifest.json
 COPY --from=dependencies --chown=www-data:www-data /var/www/html/public/assets/css /var/www/html/public/assets/css
 
 # Re-run install, but now with scripts and optimizing the autoloader...

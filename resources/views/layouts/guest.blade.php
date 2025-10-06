@@ -6,8 +6,8 @@
 
        <title>@yield('title') | {{ config('app.name', 'Laravel') }}</title>
 
-        <link rel="stylesheet" href="{{ asset('assets/css/output.css') }}" />
-        <script src="https://unpkg.com/htmx.org@2.0.6/dist/htmx.min.js" crossorigin="anonymous" integrity="sha256-JZiqjRnDi7DxuuhbLvLipPqJJYAxMWMe12IFK+wkjoc="></script>
+        <link rel="stylesheet" href="{{ mix('assets/css/output.css') }}" />
+        <script src="https://unpkg.com/htmx.org@2.0.6/dist/htmx.min.js" crossorigin="anonymous" integrity="sha256-tnaO7U86+Ftzp1BUcBvWDhfKxxiu8rf2slTl4OIEVhY="></script>
 
         @include('partials.favicons')
     </head>
