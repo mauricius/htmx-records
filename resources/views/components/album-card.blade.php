@@ -25,7 +25,7 @@
         hx-boost="true" hx-swap="outerHTML transition:true">
         <div class="shadow-sm hover:shadow-lg relative" data-transition-scope="record-{{ $id }}">
             <img class="rounded-md relative z-10" src="{{ $image_url }}"
-                alt="{{ $artist }} - {{ $name }} album cover" width="400" height="400" />
+                alt="{{ $artist }} - {{ $name }} album cover" loading="lazy" width="400" height="400" />
         </div>
         <div class="pt-4 font-semibold">{{ $name }}</div><span class="sr-only"> by</span>
         <div class="pt-1 text-gray-700 dark:text-gray-500">{{ $artist }}</div>
