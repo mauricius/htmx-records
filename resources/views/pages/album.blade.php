@@ -13,7 +13,7 @@
                 <img src="{{ AssetUrls::albumImage($album->image) }}" aria-hidden="true" width="400" height="400"
                     class="block rounded-md tag-album-cover relative z-10 bg-white"
                     style="view-transition-name: record-{{ $album->id }};" />
-                <img src="{{ asset('images/vynil-lp.webp') }}" alt="Vinyl" width="400" height="400"
+                <img src="{{ asset('static/images/vynil-lp.webp') }}" alt="Vinyl" width="400" height="400"
                     class="absolute top-0 opacity-0 vynil-image {{ $album->isPlaying() ? 'vynil-animation-in-spinning' : 'vynil-animation-in' }}"
                     style="view-transition-name: vinyl-{{ $album->id }};" aria-hidden="true"
                     x-on:song-playing.window="if ($event.detail.album_id === {{ $album->id }}) { $el.classList.remove('vynil-animation-in'); $el.classList.add('vynil-animation-in-spinning'); }"
