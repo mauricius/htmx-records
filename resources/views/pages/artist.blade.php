@@ -7,13 +7,13 @@
 <x-app-layout>
     <section>
         <div class="mx-auto max-w-screen-lg px-6 lg:px-0 flex flex-col items-start md:flex-row pt-8 pb-12">
-            <div class="shadow-xl mr-16 w-72 md:w-auto">
+            <div class="shadow-xl sm:mr-16 md:w-auto">
                 <img src="{{ asset('static/images/artists/' . $artist->image) }}" aria-hidden="true" width="400" height="400"
                     class="block rounded-md relative z-10 bg-white"
                     style="view-transition-name: artist-{{ $artist->id }};" />
             </div>
 
-            <div class="w-1/2">
+            <div class="w-full sm:w-1/2">
                 <h1 class="text-5xl font-bold tracking-tight text-gray-900 dark:text-gray-400">
                     {{ $artist->name }}
                 </h1>

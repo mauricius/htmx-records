@@ -162,11 +162,18 @@
     <!-- Responsive Navigation Menu -->
     <div :class="{ 'block': open, 'hidden': !open }" class="hidden sm:hidden">
         <div class="pt-2 pb-3 space-y-1">
-            <x-responsive-nav-link :href="route('home')" :active="request()->routeIs('index')">
-                Dashboard
+            <x-responsive-nav-link :href="route('home')" :active="request()->routeIs('home')">
+                Home
+            </x-responsive-nav-link>
+            <x-responsive-nav-link :href="route('artists.index')" :active="request()->routeIs('artists*')">
+                Artists
+            </x-responsive-nav-link>
+            <x-responsive-nav-link :href="route('albums.index')" :active="request()->routeIs('albums*')">
+                Albums
             </x-responsive-nav-link>
         </div>
 
+        @auth
         <!-- Responsive Settings Options -->
         <div class="pt-4 pb-1 border-t border-gray-200 dark:border-gray-600">
             <div class="px-4">
@@ -191,5 +198,6 @@
                 </form>
             </div>
         </div>
+        @endauth
     </div>
 </nav>

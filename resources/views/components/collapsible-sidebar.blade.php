@@ -14,7 +14,7 @@
     <div class="absolute -z-1 top-0 bottom-0 left-0 right-0 bg-black/50 backdrop-blur" @click="$dispatch('close-sidebar')"></div>
 
     <aside
-        class="fixed top-0 right-0 h-screen w-md bg-white dark:bg-gray-800 shadow-lg z-50 flex flex-col"
+        class="fixed top-0 right-0 h-screen w-full sm:w-1/3 bg-white dark:bg-gray-800 shadow-lg z-50 flex flex-col"
         x-show="show"
         x-transition:enter="transition ease-out duration-300"
         x-transition:enter-start="translate-x-full"

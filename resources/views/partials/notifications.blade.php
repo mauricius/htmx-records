@@ -25,7 +25,7 @@
                             <p class="mt-1 text-xs/5 text-gray-500">{{ $notification->data['message'] }}</p>
                         </div>
                     </div>
-                    <div class="hidden shrink-0 sm:flex sm:flex-col sm:items-end">
+                    <div class="shrink-0 sm:flex sm:flex-col sm:items-end">
                         <button
                             class="cursor-pointer rounded-md border border-transparent p-1 text-center text-sm transition-all text-gray-500 hover:bg-slate-200 focus:bg-slate-200 active:bg-slate-200"
                             type="button"
